@@ -1,0 +1,20 @@
+[general]
+name=NCPEM
+version=1.1.0
+qgisMinimumVersion=3.40
+qgisMaximumVersion=3.99
+author=Kiky Permana Setiawan
+email=kikypermana@umbjm.ac.id
+description=Inspect coastal profile evidence and map provincial categories by administrative code.
+about=National Coastal Provincial Evidence Matrix. Includes NCAI inventory, reviewed village and evidence imports, provincial mapping and sensitivity reports. Requires QGIS Processing. Offline. GPL-2.0-or-later.
+homepage=https://github.com/kikypermana-geoplan/NCPEM#readme
+repository=https://github.com/kikypermana-geoplan/NCPEM
+tracker=https://github.com/kikypermana-geoplan/NCPEM/issues
+license=GPL-2.0-or-later
+category=Vector
+icon=icon.png
+tags=coastal planning,evidence mapping,Indonesia,provincial profiles
+experimental=True
+deprecated=False
+hasProcessingProvider=yes
+changelog=1.1.0 - NCAI inventory, reviewed evidence workflow, sensitivity and reporting.
